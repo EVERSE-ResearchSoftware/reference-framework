@@ -15,6 +15,8 @@ To address the diverse needs of the research software community, the Framework o
 
 The Framework's principles are adaptable to different software types, acknowledging that requirements vary significantly between simple scripts and complex applications. A simple script should be treated differently than a complex multi-user software product. As such, all these views may change depending on the software type.
 
+Section 4 sums up the key takeaways for each reader profile. Section 5 concludes with how the parts of the framework fit together, how EVERSE puts it into practice, and how readers can use it.
+
 ## 1.2 Definitions
 
 ### 1.2.1 Research Software
