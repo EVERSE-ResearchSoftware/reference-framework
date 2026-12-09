@@ -25,13 +25,15 @@ The framework is the basis of the other EVERSE outputs, which together form what
 
 ## 5.3 How you can use the framework
 
-Section 4 gives advice by reader profile. In practice, most uses follow the same steps:
+Section 4 gives advice by reader profile. In practice, most uses follow the same cycle, shown in Figure 5:
 
-1. **Place your software.** Find its tier and lifecycle stage using Section 3. This tells you which dimensions to focus on.
-2. **Choose your indicators.** Pick a small set from the indicators repository that matches your tier and your community's practices. If your community already has a resqui configuration, start from it.
-3. **Measure.** Run the measuring tools listed in the Tech Radar, or run resqui to assess several indicators at once. Do it in continuous integration so it keeps happening.
-4. **Improve.** Use the RSQKit and the improving tools listed in the Tech Radar to act on the indicators that fail.
-5. **Show the results.** Publish them with a DASHVerse dashboard or a badge, so users, funders and your own team can see the state of the software.
+![The EVERSE software quality cycle. Each step uses one part of the EVERSE ecosystem, and all of them share the same indicators.](../figures/figure5-quality-cycle.png){ width=90% }
+
+1. **Plan (RSQKit).** Identify your role, the tier and lifecycle stage of your software (Section 3), and your goals. Then find the good practices that apply.
+2. **Choose (dimensions and indicators).** Pick a small set of indicators that fits your software's tier and your community's practices. If your community already has a resqui configuration, start from it. If an indicator you need is missing, propose it in the indicators repository.
+3. **Find tools (Tech Radar).** Look up which tools measure each of your indicators and which ones help improve it.
+4. **Measure (quality pipelines).** Run resqui on your repository, using a configuration that lists your indicators. Do it in continuous integration so it keeps happening.
+5. **Monitor (DASHVerse).** Follow the results per indicator, for one repository or a whole community, through a dashboard or a badge. The indicators that fail send you back to step 1, where RSQKit and the improving tools from the Tech Radar help you fix them.
 
 Organisations can follow the same steps at a larger scale: define the indicators that matter for their community, write them down as a configuration, and monitor their software portfolio.
 
