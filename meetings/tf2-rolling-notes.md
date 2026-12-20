@@ -11,7 +11,6 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 - Giacomo — summarise ai-everse #1 discussion, link to #38: Pending
 - Michael — progress #38: Pending
 - Giacomo — assign owners to RF issues: Pending
-- Thomas — update on the deRSE26 post-proceedings paper: Done (revision submitted 12 Nov)
 - Thomas — update on PRs #47 and #48: Done (merged 3 Dec)
 
 ## B. Reference Framework
