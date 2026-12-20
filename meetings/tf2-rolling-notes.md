@@ -2,10 +2,36 @@
 
 Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
+# TF2 Meeting Agenda — 21 December 2026
+
+**Date:** Monday, 21 December 2026 **Time:** 10:00 UK / 11:00 CET **Location:** <https://us02web.zoom.us/j/83181471617>
+
+## A. Carried-forward actions
+
+- Giacomo — summarise ai-everse #1 discussion, link to #38: Pending
+- Michael — progress #38: Pending
+- Giacomo — assign owners to RF issues: Pending
+- Thomas — update on the deRSE26 post-proceedings paper: Done (revision submitted 12 Nov)
+- Thomas — update on PRs #47 and #48: Done (merged 3 Dec)
+
+## B. Reference Framework
+
+- <https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/49>
+
+## C. Fotis's AI statement
+
+## D. AOB
+
+- everse-scan: <https://github.com/hbacard/everse-scan>
+- Next meeting date
+
+---
+
 # TF2 Meeting Agenda — 16 November 2026
 
 **Date:** Monday, 16 November 2026 **Time:** 10:00 UK / 11:00 CET **Location:** <https://us02web.zoom.us/j/83181471617>
 **Chair:** Carlos Martinez-Ortiz
+**Attending:** Daniel Garijo, Jason Maassen, Selim Kalayci
 
 ## A. Carried-forward actions
 
@@ -19,16 +45,30 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
 ## B. AI webinar (10 Nov)
 
+- Held on 10 Nov with Michael and Carlos; 62 participants at peak
+- Went well, with good questions from the audience; Carlos can say more
+
 ## C. 24 Nov AI session (Stakeholders Event)
+
+- Michelle Barker keynote, then a town hall moderated by Caterina Doglioni, with Michelle, Guido Juckeland and Dan Katz on the panel
+- Message: research software engineers remain essential in the AI era
+- Output: about a page of recommendations feeding the EVERSE policy brief
 
 ## D. Reference Framework
 
-- <https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47>
-- <https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48>
+- Giacomo and Thomas went through the RF section by section on 21 Oct and listed the fixes needed before the end of the project; publication is aimed at end of January 2027
+    - Issues are not assigned owners, Who should assign them? ACTION: Giacomo can assign them?
+- Thomas has joined the deRSE26 post-proceedings paper on the RF as co-author; the revision, based on RF v3, is due 13 Nov
+    - ACTION: Thomas to give an update
+- Thomas has two PRs open: a citation file, and good-enough practices and examples for each ISO quality dimension, which also feeds the paper
+    - ACTION: Thomas to give an update
+- Giacomo and Thomas will catch up after this call
 
 ## E. Fotis's AI statement
+No information from current call participants
 
 ## F. AOB
+ - No issues
 
 ---
 
