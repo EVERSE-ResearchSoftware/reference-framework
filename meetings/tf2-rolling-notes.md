@@ -8,7 +8,7 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
 ## A. Carried-forward actions
 
-- Giacomo — summarise [ai-everse #1](https://github.com/EVERSE-ResearchSoftware/ai-everse/issues/1) discussion, link to [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending. A summary on #1, linked to #38, follows in January.
+- Giacomo — summarise [ai-everse #1](https://github.com/EVERSE-ResearchSoftware/ai-everse/issues/1) discussion, link to [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending
 - Michael — progress [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending. No activity since 28 October. The AI recommendations go into the second Policy Brief, due summer 2027 with the extension.
 
 ## B. Reference Framework
