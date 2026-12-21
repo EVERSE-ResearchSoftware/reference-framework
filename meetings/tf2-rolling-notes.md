@@ -13,7 +13,7 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
 ## B. Reference Framework
 
-Giacomo and Thomas went through the whole RF section by section in October. The Section 2 restructure ([PR #42](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/42)), the citation file ([#47](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47)) and the ISO good-enough practices ([#48](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48)) are merged. The deRSE26 post-proceedings paper on the RF has been submitted. Thomas has proposed key takeaways and a conclusion in [PR #49](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/49), which Giacomo reviews in January; comments from others are welcome on the PR. The [open issues](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues) will be tidied and assigned owners in the same pass. The final version follows the second Policy Brief.
+Giacomo and Thomas went through the whole RF section by section in October. The Section 2 restructure ([PR #42](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/42)), the citation file ([#47](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47)) and the ISO good-enough practices ([#48](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48)) are merged. The deRSE26 post-proceedings paper on the RF has been submitted. Thomas's key takeaways and conclusion are in [PR #49](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/49), open for review; comments welcome. [Open issues](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues) to be tidied and assigned owners.
 
 ## C. Fotis's AI statement
 
