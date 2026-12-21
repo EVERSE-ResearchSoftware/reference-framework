@@ -8,11 +8,11 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
 ## A. Carried-forward actions
 
-- Giacomo — summarise ai-everse #1 discussion, link to #38: Pending
-- Michael — progress #38: Pending
-- Giacomo — assign owners to RF issues: Pending
+- Giacomo — summarise [ai-everse #1](https://github.com/EVERSE-ResearchSoftware/ai-everse/issues/1) discussion, link to [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending
+- Michael — progress [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending
+- Giacomo — assign owners to [RF issues](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues): Pending
 - Thomas — update on deRSE26 post-proceedings paper: Done (revision submitted)
-- Thomas — update on PRs #47 and #48: Done (merged 3 Dec)
+- Thomas — update on PRs [#47](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47) and [#48](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48): Done (merged 3 Dec)
 
 ## B. Reference Framework
 
