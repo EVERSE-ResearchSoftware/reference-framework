@@ -2,10 +2,65 @@
 
 Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
+# TF2 Meeting Agenda — 21 December 2026
+
+**Date:** Monday, 21 December 2026 **Time:** 10:00 UK / 11:00 CET **Location:** <https://us02web.zoom.us/j/83181471617>
+**Attending:** Giacomo Peru (UEDIN), Fotis Psomopoulos, Selim Kalayci (ELIXIR), Jose Espinosa Carrasco; Daniel Garijo (UPM) joined after the close
+
+## A. Carried-forward actions
+
+- Giacomo — summarise [ai-everse #1](https://github.com/EVERSE-ResearchSoftware/ai-everse/issues/1) discussion, link to [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending
+- Michael — progress [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending. No activity since 28 October. The AI recommendations go into the second Policy Brief, due summer 2027 with the extension.
+
+## B. Reference Framework
+
+Giacomo and Thomas went through the whole RF section by section in October. The Section 2 restructure ([PR #42](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/42)), the citation file ([#47](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47)) and the ISO good-enough practices ([#48](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48)) are merged. The deRSE26 post-proceedings paper on the RF has been submitted. Thomas's key takeaways and conclusion are in [PR #49](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/49), open for review; comments welcome. [Open issues](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues) to be tidied and assigned owners.
+
+## C. Fotis's AI statement
+
+The AI recommendations go into the second Policy Brief, due summer 2027 with the extension. The RF is finalised after the brief.
+
+## D. AOB
+
+- [everse-scan](https://github.com/hbacard/everse-scan): a command-line tool by Hugo Bacard that checks a repository against RSQKit practices and reports on quality and FAIR compliance. Giacomo tested it on lowFAT and sent feedback on 17 December.
+- Next meeting date: proposed Monday 18 January 2027 (third Monday of the month).
+
+
+## Minutes
+
+**Actions review:** No update on ai-everse #1 or #38 (Michael absent); both carry over.
+
+**Reference Framework:** Giacomo and Thomas are reviewing the RF in depth, fixing inconsistencies and missing parts (introduction, conclusion); work resumes in the new year. The deRSE26 post-proceedings paper on the RF has been submitted, in sync with this work. Proposed target for the next, probably final, version of the RF: deRSE27. Daniel (after the call) has been working on the indicators and quality pipelines; these need syncing back into the RF. He will review the technical dimensions and FAIR sections from January.
+
+**Fotis's AI statement:** The second and final policy brief is due in August 2027. Fotis shared the current points in the chat:
+
+1. We need to make sure that research software is treated as the substrate AI runs on and fund it accordingly.
+2. Mandate machine-readable provenance for AI-generated research software, before the attribution window closes.
+3. Reframe the AI reproducibility crisis as a software-quality failure, and fund leakage-auditing tools as infrastructure.
+4. Make software maintenance the central funded activity, because AI generates code far faster than maintainers.
+5. Build governance for autonomous agents as research-software authors now, not after they're ubiquitous.
+6. Ensure that direct training for research software design and development, following the good practices, is available and supported.
+
+The points have been discussed at the management board and are broadly agreed. Fotis will broaden them, as the brief covers the whole project; Guido noted some points stand without the AI keyword. Some could be starting points for the RF, with the brief and the RF referring to each other. Work on the brief has not started; Giacomo suggested using the ai-everse repository, which already holds material from these calls, to avoid duplication. Giacomo's view: the brief should not shy away from AI.
+
+**AOB:** everse-scan: Giacomo tested it; it could be part of the tools inventory and tech radar. Discussion deferred, as Hugo was absent. Next meeting: Monday 18 January 2027.
+
+## Key actions
+
+- Giacomo and Thomas — resume the RF review in January, including PR #49 and the open issues
+- Giacomo — assign Daniel the technical dimensions and FAIR review issues (#6, #7) in January
+- Daniel — sync the indicators and quality pipelines work back into the RF (January)
+- Fotis — start work on the policy brief points; decide how people contribute (ai-everse repository suggested)
+- Giacomo — summarise the ai-everse #1 discussion; link to #38 (carried over)
+- Michael — progress #38 (carried over)
+
+---
+
 # TF2 Meeting Agenda — 16 November 2026
 
 **Date:** Monday, 16 November 2026 **Time:** 10:00 UK / 11:00 CET **Location:** <https://us02web.zoom.us/j/83181471617>
 **Chair:** Carlos Martinez-Ortiz
+**Attending:** Daniel Garijo, Jason Maassen, Selim Kalayci
 
 ## A. Carried-forward actions
 
@@ -19,16 +74,30 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
 ## B. AI webinar (10 Nov)
 
+- Held on 10 Nov with Michael and Carlos; 62 participants at peak
+- Went well, with good questions from the audience; Carlos can say more
+
 ## C. 24 Nov AI session (Stakeholders Event)
+
+- Michelle Barker keynote, then a town hall moderated by Caterina Doglioni, with Michelle, Guido Juckeland and Dan Katz on the panel
+- Message: research software engineers remain essential in the AI era
+- Output: about a page of recommendations feeding the EVERSE policy brief
 
 ## D. Reference Framework
 
-- <https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47>
-- <https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48>
+- Giacomo and Thomas went through the RF section by section on 21 Oct and listed the fixes needed before the end of the project; publication is aimed at end of January 2027
+    - Issues are not assigned owners, Who should assign them? ACTION: Giacomo can assign them?
+- Thomas has joined the deRSE26 post-proceedings paper on the RF as co-author; the revision, based on RF v3, is due 13 Nov
+    - ACTION: Thomas to give an update
+- Thomas has two PRs open: a citation file, and good-enough practices and examples for each ISO quality dimension, which also feeds the paper
+    - ACTION: Thomas to give an update
+- Giacomo and Thomas will catch up after this call
 
 ## E. Fotis's AI statement
+No information from current call participants
 
 ## F. AOB
+ - No issues
 
 ---
 
