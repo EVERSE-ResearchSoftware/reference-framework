@@ -8,22 +8,21 @@ Repository: <https://github.com/EVERSE-ResearchSoftware/reference-framework>
 
 ## A. Carried-forward actions
 
-- Giacomo — summarise [ai-everse #1](https://github.com/EVERSE-ResearchSoftware/ai-everse/issues/1) discussion, link to [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending
-- Michael — progress [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending
-- Giacomo — assign owners to [RF issues](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues): Pending
-- Thomas — update on deRSE26 post-proceedings paper: Done (revision submitted)
-- Thomas — update on PRs [#47](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47) and [#48](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48): Done (merged 3 Dec)
+- Giacomo — summarise [ai-everse #1](https://github.com/EVERSE-ResearchSoftware/ai-everse/issues/1) discussion, link to [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending. A summary on #1, linked to #38, follows in January.
+- Michael — progress [#38](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues/38): Pending. No activity since 28 October. The AI recommendations go into the second Policy Brief, due summer 2027 with the extension.
 
 ## B. Reference Framework
 
-- <https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/49>
+Giacomo and Thomas went through the whole RF section by section in October. The Section 2 restructure ([PR #42](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/42)), the citation file ([#47](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/47)) and the ISO good-enough practices ([#48](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/48)) are merged. The deRSE26 post-proceedings paper on the RF has been submitted. Thomas has proposed key takeaways and a conclusion in [PR #49](https://github.com/EVERSE-ResearchSoftware/reference-framework/pull/49), which Giacomo reviews in January; comments from others are welcome on the PR. The [open issues](https://github.com/EVERSE-ResearchSoftware/reference-framework/issues) will be tidied and assigned owners in the same pass. The final version follows the second Policy Brief.
 
 ## C. Fotis's AI statement
 
+The AI recommendations go into the second Policy Brief, due summer 2027 with the extension. The RF is finalised after the brief.
+
 ## D. AOB
 
-- everse-scan: <https://github.com/hbacard/everse-scan>
-- Next meeting date
+- [everse-scan](https://github.com/hbacard/everse-scan): a command-line tool by Hugo Bacard that checks a repository against RSQKit practices and reports on quality and FAIR compliance. Giacomo tested it on lowFAT and sent feedback on 17 December.
+- Next meeting date: proposed Monday 18 January 2027 (third Monday of the month).
 
 ---
 
